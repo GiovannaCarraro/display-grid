@@ -1,0 +1,60 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+/* body{
+    
+    height: 100vh;
+    background: url(https://images.pexels.com/photos/289473/pexels-photo-289473.jpeg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+} */
+
+/* body{
+    height: 100vh;
+    background: linear-gradient(90deg, rgba(221,130,0,0.5), rgba(0,0,255,0.5), rgba(255,255,0,0.5), rgba(128,0,128,0.5)), url(https://images.pexels.com/photos/289473/pexels-photo-289473.jpeg);
+
+    background-size: cover;
+} */
+
+/* .sol{
+    width: 200px;
+    height: 200px;
+    background: radial-gradient(circle, rgb(237, 230, 169) , rgb(243, 193, 146) );
+    border-radius: 50%;
+    box-shadow: rgb(rgba(238, 225, 225, 0.287), rgb(255, 255, 255), rgb(103, 103, 112));
+    position: absolute;
+    left: 1200px;
+    top: 50px   } */
+
+
+.gridContainer{
+
+    display: grid;
+
+    grid-template-columns: repeat(6, 1fr);
+    grid-template-rows: repeat(3, 1fr);
+
+    gap: 10px 15px;
+
+    /* alinhar elementos do grid */
+    height: 100vh;
+    /* alinhar no eixo horizontal */
+    justify-content: center;
+
+    /* alinhar no eixo vertical */
+    align-items: center;
+    
+}
+
+.gridItem{
+    background-color: aquamarine;
+    padding: 20px;
+    /* margin: 25px; */
+    /* width: 200px; */
+    height: 200px;
+}
+
